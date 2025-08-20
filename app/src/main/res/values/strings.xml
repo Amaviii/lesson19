@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">lesson19</string>
+    <string name="hello_blank_fragment_a">Hello blank FragmentA</string>
+    <string name="hello_blank_fragment_b">Hello blank FragmentB</string>
 </resources>
